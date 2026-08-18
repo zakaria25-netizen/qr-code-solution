@@ -1,0 +1,51 @@
+/* Reset & Pengaturan Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: hsl(212, 45%, 89%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Desain Kartu Utama */
+.card {
+    background-color: hsl(0, 0%, 100%);
+    width: 320px;
+    padding: 16px;
+    border-radius: 20px;
+    box-shadow: 0 25px 25px rgba(0, 0, 0, 0.0476);
+    text-align: center;
+}
+
+/* Gambar QR Code */
+.card-img {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+/* Konten Teks */
+.card-content {
+    padding: 24px 16px 16px;
+}
+
+.card-content h1 {
+    font-size: 22px;
+    color: hsl(218, 44%, 22%);
+    font-weight: 700;
+    margin-bottom: 16px;
+    line-height: 1.2;
+}
+
+.card-content p {
+    font-size: 15px;
+    color: hsl(220, 15%, 55%);
+    line-height: 1.4;
+}
